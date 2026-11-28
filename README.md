@@ -2,10 +2,15 @@
 
 ## About Me
 
-- 🔭 Master's candidate currently developing Options Trading ML algorithms. BASc Chemical Engineering w/ minor in Business, & focus on AI at the University of Toronto.  
-- 📝 Passionate about leveraging data-driven insights, I explore the intersection of engineering, technology, and finance through projects in **Machine Learning </>**, **Data Engineering**, and **Quantitative Research**.  
-- 🌐 Actively building **algorithmic trading bots 📈**, experimenting with **financial time‑series modeling  💵**, and diving deeper into the world of **ML systems and automation**.  
-- I enjoy documenting my learning journey, sharing insights, and working on innovative ideas that blend chemical and physics engineering fundamentals with finance using modern computational tools and algorithms.
+🔭 Master's candidate with a BASc in Chemical Engineering, a minor in Business, and a focus on AI from the University of Toronto.
+
+💻 I enjoy building things at the intersection of engineering, artificial intelligence, and finance. Most of my work revolves around machine learning, data engineering, and quantitative research.
+
+📈 Currently building **AION Quant Labs**, where I'm developing ML-driven algorithmic trading strategies, automated options execution systems, and real-time trading analytics tools.
+
+🧪 I'm particularly interested in financial time-series modelling, market regimes, statistical kernel regression, and applying mathematical and engineering principles to financial markets.
+
+Outside of trading, I enjoy experimenting with new technologies, exploring computational problems, and documenting what I learn along the way. Most of my projects start with a question, an idea, or simply curiosity about how something works.
 
 - [View My Resume](https://drive.google.com/file/d/1ES-0zO_gwONWTIZUYMIp2L1gCYDN8Qki/view?usp=sharing)
 
