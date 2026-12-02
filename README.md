@@ -1,6 +1,6 @@
 ![Header](./JXS_github-header-banner_2.png)
 
-## About Me
+## About Me👋
 
 🧪 BASc in Chemical Engineering, minor in Business, and a focus on AI from the University of Toronto.
 
@@ -41,8 +41,8 @@ Outside of trading, I enjoy experimenting with new technologies, exploring compu
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=woi-6ix&amp;theme=tokyonight" height="150" alt="GitHub Streak" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=woi-6ix&amp;theme=tokyonight&amp;layout=donut&amp;card_width=320&amp;langs_count=5" height="150" alt="Most Used Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=woi-6ix&amp;theme=tokyonight" height="200" alt="GitHub Streak" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=woi-6ix&amp;theme=tokyonight&amp;layout=donut&amp;card_width=320&amp;langs_count=5" height="200" alt="Most Used Languages" />
 </p>
 
 ### ✍️ Random Dev Quote
