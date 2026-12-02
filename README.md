@@ -44,17 +44,16 @@ Outside of trading, I enjoy experimenting with new technologies, exploring compu
   <table>
     <tr>
       <td align="center">
-        <img 
-          src="https://github-readme-stats.tuhidulhossain.com/api/stats?username=woi-6ix&amp;theme=tokyonight&amp;show_icons=true" 
-          alt="GitHub Stats" 
-        />
+        <a href="https://github.com/Pranesh-2005/github-readme-stats-fast">
+          <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=woi-6ix&amp;theme=tokyonight" alt="GitHub Streak" />
+        </a>
+        <br />
+        <a href="https://github.com/Pranesh-2005/github-readme-stats-fast">
+          <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=woi-6ix&amp;theme=tokyonight&amp;layout=pie" alt="Top Languages Pie Chart" />
+        </a>
       </td>
       <td align="center">
-        <img 
-          src="./JXS_github-gif.gif" 
-          height="260" 
-          alt="JXS GitHub GIF" 
-        />
+        <img src="./JXS_github-gif.gif" height="260" alt="JXS GitHub GIF" />
       </td>
     </tr>
   </table>
