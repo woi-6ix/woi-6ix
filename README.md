@@ -41,15 +41,15 @@ Outside of trading, I enjoy experimenting with new technologies, exploring compu
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=woi-6ix&amp;theme=tokyonight" height="200" alt="GitHub Streak" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=woi-6ix&amp;theme=tokyonight&amp;layout=donut&amp;card_width=320&amp;langs_count=5" height="200" alt="Most Used Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=woi-6ix&amp;theme=tokyonight" height="150" alt="GitHub Streak" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=woi-6ix&amp;theme=tokyonight&amp;layout=donut&amp;card_width=320&amp;langs_count=5" height="150" alt="Most Used Languages" />
 </p>
 
 ### ✍️ Random Dev Quote
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=radical" height="150" alt="Random Dev Quote" />
-  <img src="./JXS_github-gif.gif" height="150" alt="JXS GitHub GIF" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=radical" height="200" alt="Random Dev Quote" />
+  <img src="./JXS_github-gif.gif" height="200" alt="JXS GitHub GIF" />
 </p>
 
 ### 📬 Get in Touch
