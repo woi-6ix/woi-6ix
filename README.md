@@ -49,7 +49,7 @@ Outside of trading, I enjoy experimenting with new technologies, exploring compu
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=radical" height="200" alt="Random Dev Quote" />
-  <img src="./JXS_github-gif.gif" height="200" alt="JXS GitHub GIF" />
+  <img src="./JXS_github-gif.gif" height="150" alt="JXS GitHub GIF" />
 </p>
 
 ### 📬 Get in Touch
