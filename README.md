@@ -40,37 +40,17 @@ Outside of trading, I enjoy experimenting with new technologies, exploring compu
 
 ### 📊 GitHub Stats
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/Pranesh-2005/github-readme-stats-fast">
-          <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=woi-6ix&amp;theme=tokyonight" alt="GitHub Streak" />
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://github.com/Pranesh-2005/github-readme-stats-fast">
-          <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=woi-6ix&amp;theme=tokyonight&amp;layout=donut&amp;card_width=320&amp;langs_count=5" alt="Most Used Languages" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=woi-6ix&amp;theme=tokyonight" width="54%" alt="GitHub Streak" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=woi-6ix&amp;theme=tokyonight&amp;layout=donut&amp;card_width=320&amp;langs_count=5" width="43%" alt="Most Used Languages" />
+</p>
 
 ### ✍️ Random Dev Quote
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
-      </td>
-      <td align="center">
-        <img src="./JXS_github-gif.gif" height="260" alt="JXS GitHub GIF" />
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=radical" width="60%" alt="Random Dev Quote" />
+  <img src="./JXS_github-gif.gif" width="35%" alt="JXS GitHub GIF" />
+</p>
 
 ### 📬 Get in Touch
 
