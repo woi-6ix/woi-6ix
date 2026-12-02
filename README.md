@@ -40,6 +40,28 @@ Outside of trading, I enjoy experimenting with new technologies, exploring compu
 
 ### 📊 GitHub Stats
 
+### 📊 GitHub Stats
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img 
+          src="https://github-readme-stats.tuhidulhossain.com/api/stats?username=woi-6ix&amp;theme=tokyonight&amp;show_icons=true" 
+          alt="GitHub Stats" 
+        />
+      </td>
+      <td align="center">
+        <img 
+          src="./JXS_github-gif.gif" 
+          height="260" 
+          alt="JXS GitHub GIF" 
+        />
+      </td>
+    </tr>
+  </table>
+</div>
+
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=woi-6ix&amp;theme=tokyonight" height="150" alt="GitHub Streak" />
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=woi-6ix&amp;theme=tokyonight&amp;layout=donut&amp;card_width=320&amp;langs_count=5" height="150" alt="Most Used Languages" />
