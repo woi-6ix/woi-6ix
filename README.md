@@ -1,6 +1,6 @@
 ![Header](./JXS_github-header-banner_2.png)
 
-## About Me👋
+## About Me
 
 🧪 BASc in Chemical Engineering, minor in Business, and a focus on AI from the University of Toronto.
 
