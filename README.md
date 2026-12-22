@@ -10,7 +10,7 @@
 
 🔭 I'm particularly interested in financial time-series modelling, market regimes, statistical kernel regression, and applying mathematical and engineering principles to financial markets.
 
-Outside of trading, I enjoy experimenting with new technologies, exploring computational problems, and documenting what I learn along the way. Most of my projects start with a question, an idea, or simply curiosity about how something works. I also enjoy playing poker, learning about space & astronomy, and Tae Kwon Do (currently 4th dan Black Belt).
+Outside of trading, I enjoy experimenting with new technologies, exploring computational problems, and documenting what I learn along the way. Most of my projects start with a question, an idea, or simply curiosity about how something works. I also enjoy playing poker, watching car reviews, and Tae Kwon Do (currently 4th dan Black Belt).
 
 [JXS Resume](https://drive.google.com/file/d/173aCj1vwpKpZl6wdUZQQkKvAyh-ps27S/view?usp=sharing)
 
