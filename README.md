@@ -2,11 +2,15 @@
 
 ## About Me
 
-🎓 Incoming master’s student in **Applied AI at Northeastern University**. I studied Chemical Engineering at the University of Toronto and minored in Business.
+🎓 Incoming Master’s student in **Applied AI at Northeastern University** | BASc Chemical Engineering from University of Toronto.
 
-📈 At **AION Quant Labs**, I build machine learning models for energy and commodities trading and tools for automated options execution.
+💻 I enjoy building things at the intersection of engineering, artificial intelligence, and finance. Most of my work revolves around energy markets, machine learning, data engineering, and quantitative research.
 
-🥋 Outside of work, I enjoy poker and hold a fourth-degree black belt in Taekwondo.
+📈 Currently building AION Quant Labs, where I'm developing ML-driven Energy & Commodities algorithmic trading strategies, automated options execution systems, and real-time trading analytics tools.
+
+🔭 I'm particularly interested in financial time-series modelling, market regimes, statistical kernel regression, and applying mathematical and engineering principles to financial markets.
+
+🥋 I also enjoy playing poker, watching car reviews, and Tae Kwon Do (currently 4th dan Black Belt).
 
 [JXS Resume](https://drive.google.com/file/d/173aCj1vwpKpZl6wdUZQQkKvAyh-ps27S/view?usp=sharing)
 
