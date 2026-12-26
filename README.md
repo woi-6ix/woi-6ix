@@ -54,4 +54,4 @@ Outside of trading, I enjoy experimenting with new technologies, exploring compu
 
 ### 📬 Get in Touch
 
-[![htmx](https://skillicons.dev/icons?i=htmx)](https://jxs-personal.carrd.co/)[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/satya-sathwik-juttada-6ix/) [![Instagram](https://skillicons.dev/icons?i=instagram)](https://instagram.com/sathwikj.8)
+[![htmx](https://skillicons.dev/icons?i=htmx)](https://jxs-porfolio.vercel.app/)[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/satya-sathwik-juttada-6ix/) [![Instagram](https://skillicons.dev/icons?i=instagram)](https://instagram.com/sathwikj.8)
